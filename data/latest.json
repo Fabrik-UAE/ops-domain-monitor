@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-19T11:08:01Z",
+  "checkedAt": "2026-12-20T11:17:10Z",
   "domains": {
     "fabrik.co.uk": {
       "domain": "fabrik.co.uk",
       "registrar": "Behrendt Professional Corporation t/a Amazing Domains",
       "created": "2015-12-21",
-      "updated": "2025-12-20",
-      "expires": "2026-12-21",
+      "updated": "2026-12-19",
+      "expires": "2027-12-21",
       "nameservers": [
         "freedns1.registrar-servers.com",
         "freedns2.registrar-servers.com",
@@ -15,15 +15,11 @@
         "freedns5.registrar-servers.com"
       ],
       "status": [
-        "active"
+        "renew period"
       ],
-      "lastChecked": "2026-12-19T11:08:01Z",
-      "lastChanged": "2026-09-18T12:59:37Z",
-      "alertedThresholds": [
-        90,
-        30,
-        7
-      ],
+      "lastChecked": "2026-12-20T11:17:10Z",
+      "lastChanged": "2026-12-20T11:17:10Z",
+      "alertedThresholds": [],
       "error": null,
       "consecutiveErrors": 0
     },
@@ -40,7 +36,7 @@
       "status": [
         "active"
       ],
-      "lastChecked": "2026-12-19T11:08:01Z",
+      "lastChecked": "2026-12-20T11:17:10Z",
       "lastChanged": "2026-09-18T12:59:37Z",
       "alertedThresholds": [
         90
@@ -64,7 +60,7 @@
         "client transfer prohibited",
         "client update prohibited"
       ],
-      "lastChecked": "2026-12-19T11:08:01Z",
+      "lastChecked": "2026-12-20T11:17:10Z",
       "lastChanged": "2026-11-06T13:19:36Z",
       "alertedThresholds": [],
       "error": null,
@@ -85,7 +81,7 @@
       "status": [
         "client transfer prohibited"
       ],
-      "lastChecked": "2026-12-19T11:08:01Z",
+      "lastChecked": "2026-12-20T11:17:10Z",
       "lastChanged": "2026-09-18T12:59:37Z",
       "alertedThresholds": [],
       "error": null,
